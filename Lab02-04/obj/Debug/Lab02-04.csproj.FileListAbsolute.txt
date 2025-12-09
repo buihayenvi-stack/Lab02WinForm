@@ -1,0 +1,17 @@
+C:\Users\Administrator\source\repos\Lab02\Lab02-04\bin\Debug\Lab02-04.exe.config
+C:\Users\Administrator\source\repos\Lab02\Lab02-04\bin\Debug\Lab02-04.exe
+C:\Users\Administrator\source\repos\Lab02\Lab02-04\bin\Debug\Lab02-04.pdb
+C:\Users\Administrator\source\repos\Lab02\Lab02-04\obj\Debug\Lab02-04.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\Lab02\Lab02-04\obj\Debug\Lab02_04.frmQLTK.resources
+C:\Users\Administrator\source\repos\Lab02\Lab02-04\obj\Debug\Lab02_04.Properties.Resources.resources
+C:\Users\Administrator\source\repos\Lab02\Lab02-04\obj\Debug\Lab02-04.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\Lab02\Lab02-04\obj\Debug\Lab02-04.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\Lab02\Lab02-04\obj\Debug\Lab02-04.exe
+C:\Users\Administrator\source\repos\Lab02\Lab02-04\obj\Debug\Lab02-04.pdb
+E:\New folder (3)\Lab02\Lab02-04\obj\Debug\Lab02-04.csproj.AssemblyReference.cache
+E:\New folder (3)\Lab02\Lab02-04\obj\Debug\Lab02_04.frmQLTK.resources
+E:\New folder (3)\Lab02\Lab02-04\obj\Debug\Lab02_04.Properties.Resources.resources
+E:\New folder (3)\Lab02\Lab02-04\obj\Debug\Lab02-04.csproj.GenerateResource.cache
+E:\New folder (3)\Lab02\Lab02-04\obj\Debug\Lab02-04.csproj.CoreCompileInputs.cache
+E:\New folder (3)\Lab02\Lab02-04\obj\Debug\Lab02-04.exe
+E:\New folder (3)\Lab02\Lab02-04\obj\Debug\Lab02-04.pdb
